@@ -32,11 +32,11 @@ Adding a comment(need to have ROLE_USER to do it):
 
 To start the Application: Download a jar, and launch it with java command pointing at the jar
 
-![](movies/docs/StartAppFromCommandLine.jpg)
+![](https://github.com/kamudo/movies/docs/StartAppFromCommandLine.jpg)
 
 in the "Tomcat" container on port 8080: localhost:8080 
 
-![](movies/docs/AppRunsInTomcatOnPort8080.jpg)
+![](https://github.com/kamudo/movies/docs/AppRunsInTomcatOnPort8080.jpg)
 
 Postman was used to test the Restful Api.
 
