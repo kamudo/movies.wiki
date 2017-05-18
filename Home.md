@@ -32,30 +32,15 @@ Adding a comment(need to have ROLE_USER to do it):
 
 To start the Application: Download a jar, and launch it with java command pointing at the jar
 
-![](https://github.com/kamudo/movies/docs/StartAppFromCommandLine.jpg)
-
-in the "Tomcat" container on port 8080: localhost:8080 
-
-![](https://github.com/kamudo/movies/docs/AppRunsInTomcatOnPort8080.jpg)
+THe app runns in the "Tomcat" container on port 8080: localhost:8080 
 
 Postman was used to test the Restful Api.
-
-Inline images 3
 
 Basic Authentication for users and their associated roles ROLE_USER and ROLE_ADMIN as per specification was added.
 Full set of users can be found in: movies.kamudo.com.githab.config.SecurityConfiguration.
 
-Inline images 4
+When adding a movie one would have to be authenticated as an admin, to add comments user role is required.
 
-
-Inline images 6
-
-
-Adding a movie one would have to be authenticated as an admin, to add comments user role is required.
-
-Inline images 5
-
-I look forward to you feedback
 Cheers
 
 Kirill
